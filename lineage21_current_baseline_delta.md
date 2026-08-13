@@ -404,3 +404,4 @@ LineageOS 21.0 上游基线可比较。
 - `docs/lineage21_baseline_port_conflicts.md`：精简基线重放和 UL 补充迁移冲突。
 - `docs/lineage21_lineageos_ul_gap_analysis.md`：LineageOS-UL 对照、差异和实施结果。
 - `docs/lineage21_port_conflicts.md`：早期完整补丁移植冲突记录。
+
